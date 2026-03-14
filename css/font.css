@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Raleway-Thin';
+    src: url(../fonts/Raleway-Thin.ttf);
+}
+@font-face {
+    font-family: 'Raleway-ExtraLightItalic';
+    src: url(../fonts/Raleway-ExtraLightItalic.ttf);
+}
+/* 200 */
+@font-face {
+    font-family: 'Raleway-Regular';
+    src: url(../fonts/Raleway-Regular.ttf);
+}
+/* 400 */
+@font-face {
+    font-family: 'Roboto-Regular';
+    src: url(../fonts/Roboto-Regular.ttf);
+}
+/* 400 */
+@font-face {
+    font-family: 'Raleway-Medium';
+    src: url(../fonts/Raleway-Medium.ttf);
+}
+/* 500 */
+@font-face {
+    font-family: 'Raleway-Bold';
+    src: url(../fonts/Raleway-Bold.ttf);
+}
+/* 700 */
+@font-face {
+    font-family: 'Raleway-Black';
+    src: url(../fonts/Raleway-Black.ttf);
+}

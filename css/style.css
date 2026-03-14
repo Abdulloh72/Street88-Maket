@@ -1,0 +1,336 @@
+@import url(font.css);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Raleway-Regular';
+
+}
+
+.container {
+    max-width: 1140px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+nav {
+    background: #0C0C0C;
+    /* padding: 18px 0; */
+    border-bottom: 1px solid white;
+    /* background: #00000080; */
+
+}
+
+.nav__navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__navigation-mini {
+    display: flex;
+    align-items: center;
+
+}
+
+.nav__mini-title {
+    color: white;
+    font-family: 'Roboto-Regular';
+    margin-left: 5px;
+
+}
+
+.ul__list {
+    display: flex;
+    padding: 20px 0;
+}
+
+.ul__list-link {
+    font-family: 'Roboto-Regular';
+    line-height: 18px;
+    color: white;
+    margin-left: 20px;
+}
+
+.ul__link {
+    margin-left: 0;
+    padding: 22px 14px;
+    transition: 0.5s;
+}
+
+.ul__link:hover {
+    background: #69CF17BF;
+
+}
+
+/* header start */
+
+.header {
+    background: url(../img/food-burger-wallpaper-preview\ 1.jpg) no-repeat center/cover;
+    height: 100vh;
+}
+
+.header__title {
+    padding: 167px 0 18px;
+    color: #69CF17;
+    font-size: 72px;
+    font-family: 'Raleway-Black';
+
+}
+
+.header__subtitle {
+    font-size: 36px;
+    color: #69CF17;
+    line-height: 17px;
+    padding-bottom: 18px;
+}
+
+.header__txt {
+    color: white;
+    font-size: 18px;
+    line-height: 24px;
+    padding-bottom: 30px;
+}
+
+.header__link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__link-test {
+    font-size: 50px;
+    color: white;
+    font-family: 'Raleway-Thin';
+    padding: 33px 76px;
+    background: #69CF1780;
+    display: inline-block;
+
+}
+
+.header__link-tests {
+    padding: 15px 70px;
+    /* font-size: 18px; */
+    color: white;
+    background: linear-gradient(90deg, #69CF17 0%, #417D11 100%);
+    border-radius: 6px;
+}
+
+/* header end */
+
+.box {
+    height: 48px;
+    background: #000;
+}
+
+.menu {
+    background: #292929;
+}
+
+.ul__menu {
+    display: flex;
+    column-gap: 32px;
+    margin-left: 21px;
+
+}
+
+.ul__menu-list {
+    color: white;
+    font-size: 18px;
+    line-height: 24px;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.ul__menu-list::before {
+    content: '';
+    width: 0;
+    bottom: 0;
+    height: 3px;
+    background: white;
+    position: absolute;
+    transition: 0.5s;
+}
+
+.ul__menu-list:hover::before {
+    width: 100%;
+}
+
+/* main start */
+.main {
+    background: #393636;
+
+}
+
+.card {
+    max-width: 370px;
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 4px;
+    background: black;
+    color: white;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.icon {
+    position: relative;
+}
+
+.icon__img {
+    width: 100%;
+    display: block;
+}
+
+.icon__link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background: #69CF17E5;
+    transition: 0.5s;
+    opacity: 0;
+    transform: rotate(90deg) scale(0.5);
+
+}
+
+.icon__link:hover {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+
+}
+
+.fas {
+    color: white;
+}
+
+.icon__title {
+    font-size: 19px;
+    padding: 15px 0;
+    font-family: 'Raleway-Bold';
+    line-height: 15px;
+
+}
+
+.icon__text {
+    font-size: 19px;
+    line-height: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 15px;
+    place-items: center;
+    margin: 0 auto;
+    /* max-width: 1600px; */
+}
+
+.block {
+    background: white;
+}
+
+.block__text {
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Raleway-Bold';
+    color: #69CF17;
+    padding: 20px 0;
+    line-height: 40px;
+
+
+}
+
+/* main end */
+
+/* footer start */
+.footer {
+    background: linear-gradient(180deg, #000000 0%, rgba(105, 207, 23) 150%);
+}
+
+.footer__box {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 30px 0 81px;
+}
+
+.footer__box-text{
+    color: white;
+    font-size: 20px;
+    font-family: 'Roboto-Regular';
+    line-height: 24px;
+
+}
+
+.footer__list{
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+    padding-bottom: 81px;
+}
+
+.footer__list-link{
+    color: white;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+    font-family: 'Roboto-Regular';
+    
+    
+}
+/* footer end */
+
+.footer__line{
+    background: #1A3406;
+    
+}
+
+.footer__line-text{
+    text-align: center;
+    color: white;
+    line-height: 19px;
+    font-family: 'Roboto-Regular';
+    padding: 19px 0;
+}
+
+.main__text-title{
+    background: url(../img/photo_cropped\ 1.jpg) no-repeat center/cover;
+    min-height: 400px;
+}
+
+.main__text-subtitle{
+    color:#69CF17B2;
+    font-size: 55px;
+    line-height: 65px;
+    font-family: 'Raleway-Bold';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 167px;
+    opacity: 0.6;
+    
+}
+.main__box-title{
+    color: white;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Raleway-Bold';
+    padding: 30px 0;
+}
+
+.main__bg{
+    background: #000;
+}
